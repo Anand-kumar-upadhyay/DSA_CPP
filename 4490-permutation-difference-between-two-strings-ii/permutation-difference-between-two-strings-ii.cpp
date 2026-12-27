@@ -20,12 +20,10 @@ public:
 
         for(auto ele:mp1)
         {
-            vector<int>a=ele.second;
-            vector<int>b=mp2[ele.first];
-
-            for(int i=0;i<a.size();i++)
+            
+            for(int i=0;i<ele.second.size();i++)
             {
-                ans+=abs(a[i]-b[i]);
+                ans+=abs(ele.second[i]-mp2[ele.first][i]);
             }
         }
 
