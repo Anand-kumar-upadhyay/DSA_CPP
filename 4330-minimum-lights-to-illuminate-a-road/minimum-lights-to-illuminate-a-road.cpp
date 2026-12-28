@@ -20,11 +20,8 @@ public:
         }
 
         for(int i=1;i<n;i++)v[i]+=v[i-1];
-        
-        for(auto ele:v)
-        {
-            //cout<<ele<<" ";
-        }
+
+       
 
 
         for(int i=0;i<n;i++)
