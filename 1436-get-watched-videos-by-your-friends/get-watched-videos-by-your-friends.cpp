@@ -17,13 +17,7 @@ public:
         }
         vector<vector<int>>v(n+1);
         
-        for(int i=0;i<f.size();i++)
-        {
-            for(int j=0;j<f[i].size();j++)
-            {
-            v[i].push_back(f[i][j]);
-            }
-        }
+        
         vector<int>vis(n+1,0);
         vis[id]=1;
 
@@ -40,7 +34,7 @@ public:
 
 
 
-            for(auto ele:v[x])
+            for(auto ele:f[x])
             {
                 if(vis[ele]==0)
                 {
